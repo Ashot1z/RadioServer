@@ -1,0 +1,68 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #1e1f2b 0%, #2b1e3f 100%);
+    color: #eaeaf2;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.player-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    padding: 32px 40px;
+    width: 420px;
+    text-align: center;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+
+h1 { font-size: 1.5rem; margin-bottom: 20px; }
+
+label { display: block; margin-bottom: 6px; color: #aab; font-size: 0.9rem; }
+
+select {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: #24253a;
+    color: #eaeaf2;
+    margin-bottom: 20px;
+}
+
+.now-playing { margin-bottom: 16px; }
+
+.track-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    min-height: 1.4em;
+    color: #9fd3ff;
+}
+
+.listeners { font-size: 0.85rem; color: #8f9; margin-top: 4px; }
+
+audio { width: 100%; margin-bottom: 16px; }
+
+.controls { display: flex; gap: 12px; justify-content: center; margin-bottom: 12px; }
+
+button {
+    padding: 10px 22px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #4f6ef7;
+    color: white;
+    transition: background 0.2s;
+}
+
+button:hover { background: #6c84ff; }
+
+.uptime { font-size: 0.85rem; color: #aab; min-height: 1.2em; }
+
+.status { font-size: 0.8rem; color: #f88; min-height: 1.2em; margin-top: 6px; }

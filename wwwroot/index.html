@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Интернет-радио</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="player-card">
+        <h1>📻 Интернет-радио</h1>
+
+        <label for="station">Станция:</label>
+        <select id="station"></select>
+
+        <div class="now-playing">
+            <div class="track-name" id="trackName">—</div>
+            <div class="listeners" id="listeners">Слушателей: …</div>
+        </div>
+
+        <!-- Сам плеер: src указывает на HTTP-поток сервера -->
+        <audio id="audio" controls autoplay></audio>
+
+        <div class="controls">
+            <button id="playBtn">▶ Play</button>
+            <button id="pauseBtn">⏸ Pause</button>
+        </div>
+
+        <div class="uptime" id="uptime"></div>
+        <div class="status" id="status"></div>
+    </main>
+
+    <script src="player.js"></script>
+</body>
+</html>

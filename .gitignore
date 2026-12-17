@@ -1,0 +1,10 @@
+# ASP.NET Core
+bin/
+obj/
+*.user
+.vs/
+
+# Логи
+server.log
+server.err.log
+headers.txt
